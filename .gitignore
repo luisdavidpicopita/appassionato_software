@@ -1,0 +1,50 @@
+# Ignorar archivos sensibles y configuraciones locales
+.env
+*.env
+*.key
+*.pem
+*.crt
+*.p12
+*.jks
+*.secret
+*.token
+*.credentials
+config/*.json
+config/*.yml
+config/*.yaml
+
+# Ignorar archivos de usuario y sistema
+*.log
+*.sqlite
+*.db
+.DS_Store
+Thumbs.db
+
+# Ignorar dependencias y compilados
+node_modules/
+dist/
+build/
+out/
+coverage/
+
+# Python
+*.pyc
+__pycache__/
+
+# Django
+db.sqlite3
+*.sqlite3
+/staticfiles/
+/media/
+
+# Entornos virtuales
+venv/
+env/
+ENV/
+
+# Migraciones innecesarias
+*/migrations/*.pyc
+*/migrations/__pycache__/
+
+# VS Code settings
+.vscode/
