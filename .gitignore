@@ -4,7 +4,7 @@
 *.key
 *.pem
 *.crt
-*.p12
+*.p1
 *.jks
 *.secret
 *.token
